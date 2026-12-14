@@ -5,3 +5,7 @@
 [submodule "submodules/uefi-peim-harness"]
 	path = submodules/uefi-peim-harness
 	url = https://github.com/bartman081523/uefi-peim-harness.git
+[submodule "submodules/rsleigh"]
+	path = submodules/rsleigh
+	url = https://github.com/bartman081523/rsleigh.git
+	branch = uefi-and-container-detection
